@@ -2712,14 +2712,14 @@ requests = ">=2.7.0,<3.0.0"
 
 [[package]]
 name = "perceval-pontoon"
-version = "0.3.11rc2"
+version = "0.3.11"
 description = "Perceval backend for Pontoon"
 optional = false
 python-versions = "<4.0,>=3.10"
 groups = ["main"]
 files = [
-    {file = "perceval_pontoon-0.3.11rc2-py3-none-any.whl", hash = "sha256:e71e24df512fc419afd9731af97f96535541d9ca934fff3165b04ce86a9be960"},
-    {file = "perceval_pontoon-0.3.11rc2.tar.gz", hash = "sha256:183c8e7e57b46be430b7854f6164043a25adeb2fe5bab1e4efb7a2af36ddca06"},
+    {file = "perceval_pontoon-0.3.11-py3-none-any.whl", hash = "sha256:517ae33cab94221da02b1426a947da4e09a5357fba917e3e4b55651a5ef01d7a"},
+    {file = "perceval_pontoon-0.3.11.tar.gz", hash = "sha256:eeaa1ff94ee91fbdceb5071f578feb3bda01bea6446d5d614d6d95971a30bdb2"},
 ]
 
 [package.dependencies]
@@ -2728,14 +2728,14 @@ perceval = ">=0.19"
 
 [[package]]
 name = "perceval-public-inbox"
-version = "0.2.11rc2"
+version = "0.2.11"
 description = "Perceval backend for public-inbox."
 optional = false
 python-versions = "<4.0,>=3.10"
 groups = ["main"]
 files = [
-    {file = "perceval_public_inbox-0.2.11rc2-py3-none-any.whl", hash = "sha256:82467333faa0ede8ea9e433d8b90976dc61627afd399e354f892d1d15f8bcd58"},
-    {file = "perceval_public_inbox-0.2.11rc2.tar.gz", hash = "sha256:d49c6953692588f5754dbd71d6b854994367e2f010f9147b3525445d411eb4ff"},
+    {file = "perceval_public_inbox-0.2.11-py3-none-any.whl", hash = "sha256:0e9d84b340f206301e5f5674779e49f788994ec8b432c518bae87d7e8752855e"},
+    {file = "perceval_public_inbox-0.2.11.tar.gz", hash = "sha256:81d8f8f2b12c4db90b0d4bb157c4faf40e3d5747f49d487d5bf4e0ee263cfec5"},
 ]
 
 [package.dependencies]
@@ -2761,14 +2761,14 @@ requests = ">=2.7.0,<3.0.0"
 
 [[package]]
 name = "perceval-topicbox"
-version = "0.2.11rc2"
+version = "0.2.11"
 description = "Perceval backend for Topicbox"
 optional = false
 python-versions = "<4.0,>=3.10"
 groups = ["main"]
 files = [
-    {file = "perceval_topicbox-0.2.11rc2-py3-none-any.whl", hash = "sha256:dab5f1418bf988aed61bf9a30a75a2624f90b24f4c4c037dbbc3bb7639aff256"},
-    {file = "perceval_topicbox-0.2.11rc2.tar.gz", hash = "sha256:69b4ae98e9b33203448bafeca1c459e9de69fc11b3f73d12e204c5bb0e676cab"},
+    {file = "perceval_topicbox-0.2.11-py3-none-any.whl", hash = "sha256:68c724d7b23ba807c9618088a895953865ccc1e3f7608c378a57d404ed31f83f"},
+    {file = "perceval_topicbox-0.2.11.tar.gz", hash = "sha256:1b7871c98bbd635505e465b9ce5a490dafaa97f3a0f05db76a234bd92c15de7d"},
 ]
 
 [package.dependencies]
