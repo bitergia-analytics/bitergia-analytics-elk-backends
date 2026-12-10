@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "bap-elk-backends"
-version = "0.8.9-rc.3"
+version = "0.8.9"
 description = "GrimoireELK plugic for public-inbox."
 authors = [
     "Bitergia Developers"
